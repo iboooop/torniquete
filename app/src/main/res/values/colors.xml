@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryBlue">#6A8EAD</color>
+    <color name="grayF5">#F5F5F5</color>
+    <color name="grayF7">#F7EBEB</color>
+    <color name="deepBlue">#3B5892</color>
+    <color name="primaryRed">#D8444A</color>
+    <color name="white">#FFFFFF</color>
+</resources>
